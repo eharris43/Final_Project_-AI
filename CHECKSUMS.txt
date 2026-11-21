@@ -1,0 +1,28 @@
+# SHA-256 checksums for the CSC 411/511 Final Project starter, version 1.0.3.
+#
+# Check the provided files:   sha256sum -c CHECKSUMS.txt
+#                     macOS:   shasum -a 256 -c CHECKSUMS.txt
+#
+# munger.py MUST match its digest below; it is checked when your bundle is graded.
+# munger.py also matches each brdf/*.binary in your project against this list.
+# src/network.py, REPORT.md and course.txt are files you edit, so theirs will change.
+
+9259b814c6183f40a39867c7da8047a43a51321edae4a6384c7ea3f31f7081cd  .gitignore
+fc8434e96a6f61d4df722246c1c32e03d2c8ae3b96760fcdae2cd6a8b81f3428  AI_USAGE.template.md
+9f9095a5a1b1df38f06cf33ec073f283475d5c0927edd32b9ddc33c746684829  README.md
+acec75cf0193de2417cfd9752b8c551538f86d7cc920f580ccc4b549f6c8cd5e  REPORT.md
+f5e5c9534532840fcd45bb002e69ed85c61dba2753450e26b448b7df1481e24d  VERSION
+1c0241b7cbce8c2d1d6a3d349b7b635d4dfbe229e75bee607b75d1998dcc8a5f  brdf/MERL-SHA256.txt
+bd0b2ba4ba766b241a6122e2ef5a15e2e0b68cf2e680565f77d577d1da2364f0  brdf/README.md
+c984c9c4eb1ed84bc5c7f440c5151ee38d24e10047ab93dae1429f7169d04378  conftest.py
+9cc6ce83098a2d1c852b990cedc63220f77a3e4cac7e605949da8fde0e4a3191  course.txt
+e5b5b98ff3ee8b6c79aaf8b53ba50bcab5677ba8c0d0bfa24f1ffae35b72d2d0  munger.py
+a037af7a85551e3e0d5ce9dca4207f9a7e0f091fd0d9022a1f6095564908bde4  reader/README.md
+a0faa5e2093d7b6086fff465f0a2c9b95d8443109c1a33bb212c0b1593f963f3  renderer/brdf_render.cpp
+f33f5f3d2508441faeff602a77807447d11a470190e14e5fc711da2295b139cd  requirements.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  src/__init__.py
+2ba4c328ece7dbd70a435526dce0276ea0c33ae05ce9bd1308bf6d368367dd15  src/brdf_inputs.py
+920c0a43f93f71f0de0e299c07b2af1515ca11be662ca322199256ed4907e4e8  src/export_model.py
+1f2abcd14d7607ce719bc3f99bfbd3c60432bbd618fec040edc5ad8228d958e4  src/network.py
+cfbb7e75aedb60b39d86ce3c7eb9d11051f0ce7d0815cda8c9113b60ee76f6b3  src/nn_diagram.py
+45bee9ed86497667ac0d59591aec8ffc03b02bddc149496b069e5080998b33cc  tests/test_provided.py

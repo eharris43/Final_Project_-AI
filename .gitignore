@@ -1,0 +1,26 @@
+# The MERL materials and the tables you generate are large: keep them out of git.
+# munger.py records their checksums without copying them.
+brdf/*.binary
+data/*
+!data/.gitkeep
+
+# The compiled reader
+reader/brdfread
+reader/brdfread.exe
+reader/*.o
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Bundles made by munger.py
+*_bundle.txt
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
