@@ -50,7 +50,12 @@ white-marble test log-MSE 0.028375.
 
 ## Extension track(s)
 
-Extension track choice and results will be added after selecting one of the course-approved tracks.
+I completed Track F, comparing materials. The reproducible code is
+`tracks/compare_materials.py`, and its output is `tracks/material_comparison.csv`. By raw test
+MSE, chrome was hardest to fit (1323.697362), followed by white marble (165.355044) and green
+acrylic (144.364508); red plastic was easiest (0.004724). Chrome also had the largest renderer
+image RMSE (0.1582), consistent with its sharp specular highlight. The per-angle error files and
+`results/render.png` provide the corresponding spatial evidence.
 
 ## What the error numbers hide
 

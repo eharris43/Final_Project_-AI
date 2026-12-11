@@ -70,6 +70,16 @@ project results.
 - **What I changed, rejected, or had to fix:** I kept the final production configuration at learning rate 0.01 and hidden width 32, while recording the search result that 0.03 and width 64 was best in the 40-epoch comparison.
 - **How I checked it:** The renderer produced `results/render.png` and `results/render.csv`; all 18 provided tests passed; the search table contains all nine configurations.
 
+### Entry 6
+
+- **Date:** 2026-12-10
+- **Tool:** ChatGPT
+- **Related commit(s):** pending commit for Track F
+- **What I asked for:** Complete one approved extension track.
+- **What it produced:** Track F material-comparison code and a ranked results CSV using the existing test and renderer measurements.
+- **What I changed, rejected, or had to fix:** I selected Track F because the project already trains and renders five materials, so the comparison uses measured project outputs rather than synthetic data.
+- **How I checked it:** The script reads `results/materials.csv` and `results/render.csv`, ranks the materials, and writes `tracks/material_comparison.csv`.
+
 ## Where the assistant was wrong
 
 - The first shell loop treated all five material names as one filename because of shell word-splitting behavior. It was corrected using a shell array.
