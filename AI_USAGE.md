@@ -60,6 +60,16 @@ project results.
 - **What I changed, rejected, or had to fix:** I used the selected five materials, white marble as primary, a 4-32-1 tanh network, scaled-angle inputs, `log1p` targets, learning rate 0.01, batch size 8,192, and patience 10 with a 150-epoch maximum.
 - **How I checked it:** All five runs completed; the final network diagram was generated; all 18 provided tests passed.
 
+### Entry 5
+
+- **Date:** 2026-12-10
+- **Tool:** ChatGPT
+- **Related commit(s):** pending commit for evaluation and hyperparameter results
+- **What I asked for:** Complete Step 4.4 evaluation and the CSC 411 hyperparameter comparison.
+- **What it produced:** Best-weight restoration with patience-10 early stopping, training plots, three error metrics, per-angle-pair error CSVs, renderer output, and a nine-configuration primary-material search.
+- **What I changed, rejected, or had to fix:** I kept the final production configuration at learning rate 0.01 and hidden width 32, while recording the search result that 0.03 and width 64 was best in the 40-epoch comparison.
+- **How I checked it:** The renderer produced `results/render.png` and `results/render.csv`; all 18 provided tests passed; the search table contains all nine configurations.
+
 ## Where the assistant was wrong
 
 - The first shell loop treated all five material names as one filename because of shell word-splitting behavior. It was corrected using a shell array.

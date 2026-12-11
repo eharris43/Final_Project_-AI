@@ -4,6 +4,9 @@ import csv
 from pathlib import Path
 
 import numpy as np
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 
 from src.brdf_inputs import encode
 from src.export_model import export
@@ -64,7 +67,17 @@ def main():
             writer = csv.writer(f)
             writer.writerow(("epoch", "train_log_mse", "test_log_mse"))
             writer.writerows((i + 1, tr, va) for i, (tr, va) in enumerate(zip(history["train_loss"], history["validation_loss"])))
-        summary_rows.append((material, len(history["train_loss"]), history["train_loss"][-1], history["validation_loss"][-1]))
+        best_epoch = int(np.argmin(history["validation_loss"]) + 1)
+        summary_rows.append((material, best_epoch, history["train_loss"][best_epoch - 1], history["validation_loss"][best_epoch - 1]))
+        fig, axis = plt.subplots(figsize=(7, 4.5))
+        epochs = np.arange(1, len(history["train_loss"]) + 1)
+        axis.plot(epochs, history["train_loss"], label="training error", color="red")
+        axis.plot(epochs, history["validation_loss"], label="test error", color="blue")
+        axis.set(xlabel="training epochs", ylabel="log(1 + reflectance) MSE", title=f"{material} training")
+        axis.legend()
+        fig.tight_layout()
+        fig.savefig(results / f"{material}_errors.png", dpi=160)
+        plt.close(fig)
         print(f"  epochs={len(history['train_loss'])} train={history['train_loss'][-1]:.6f} test={history['validation_loss'][-1]:.6f}", flush=True)
 
     with (results / "materials.csv").open("w", newline="", encoding="utf-8") as f:

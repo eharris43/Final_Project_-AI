@@ -149,6 +149,7 @@ class Network:
         rng = np.random.default_rng(seed)
         history = {"train_loss": [], "validation_loss": []}
         best = np.inf
+        best_weights = None
         stale = 0
         for _ in range(epochs):
             order = rng.permutation(len(X))
@@ -162,11 +163,15 @@ class Network:
                 val_loss = float(np.mean((self.forward(vx) - vy) ** 2))
                 history["validation_loss"].append(val_loss)
                 if val_loss < best - 1e-12:
-                    best, stale = val_loss, 0
+                    best = val_loss
+                    best_weights = [w.copy() for w in self.weights]
+                    stale = 0
                 else:
                     stale += 1
                 if patience is not None and stale >= patience:
                     break
+        if best_weights is not None:
+            self.weights = best_weights
         return history
 
     def save(self, path):

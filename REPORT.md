@@ -35,11 +35,18 @@ green-acrylic 0.043899, and gold-metallic-paint 0.007665. The per-epoch curves a
 
 ## Error, measured three ways
 
-Mean squared error, error after log(1 + value), and where in (θi, θo) the test error is largest.
+For white marble, the reflectance MSE is 165.355044, the log-transformed MSE is 0.028375, and
+the largest theta-pair MSE is 26369.586948 at (theta_in, theta_out) = (1.472622, 1.472622).
+The corresponding values for every material are in `results/materials.csv`; per-pair errors are
+in `results/*_pair_errors.csv`, and renderer image RMSEs are in `results/render.csv`.
 
 ## Hyperparameters
 
-On your primary material: the runs that justify your choices (511: the validation search table).
+For CSC 411, I tested all nine combinations of learning rates 0.003, 0.01, and 0.03 with hidden
+widths 16, 32, and 64 on white marble. The complete table is `results/hyperparameters.csv`.
+The best 40-epoch comparison was learning rate 0.03 and width 64, with test log-MSE 0.028341.
+The final production runs used learning rate 0.01 and width 32 for all materials, with final
+white-marble test log-MSE 0.028375.
 
 ## Extension track(s)
 

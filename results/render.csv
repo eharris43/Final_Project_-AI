@@ -1,0 +1,6 @@
+row,material,network,image_rmse,measured
+1,chrome,4-32-1,0.1582,brdf/chrome.binary
+2,gold-metallic-paint,4-32-1,0.1470,brdf/gold-metallic-paint.binary
+3,green-acrylic,4-32-1,0.1043,brdf/green-acrylic.binary
+4,red-plastic,4-32-1,0.0294,brdf/red-plastic.binary
+5,white-marble,4-32-1,0.0374,brdf/white-marble.binary
