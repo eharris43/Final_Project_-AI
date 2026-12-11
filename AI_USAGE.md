@@ -50,6 +50,16 @@ project results.
 - **What I changed, rejected, or had to fix:** I reviewed the implementation and verified that it uses one hidden layer and one linear output for CSC 411.
 - **How I checked it:** Fifteen applicable provided tests passed; a training sanity check reduced loss from 1.116429 to 0.016486; each material split had 524,288 training rows and 524,288 test rows with all 256 polar-angle pairs in both sets.
 
+### Entry 4
+
+- **Date:** 2026-12-10
+- **Tool:** ChatGPT
+- **Related commit(s):** pending commit for final training artifacts
+- **What I asked for:** Train the five CSC 411 material networks, create the final weights and diagram, and run the complete checks.
+- **What it produced:** Reproducible training code, five saved networks, five error CSV files, `results/materials.csv`, `results/weights.txt`, per-material renderer models, and `results/network.svg`.
+- **What I changed, rejected, or had to fix:** I used the selected five materials, white marble as primary, a 4-32-1 tanh network, scaled-angle inputs, `log1p` targets, learning rate 0.01, batch size 8,192, and patience 10 with a 150-epoch maximum.
+- **How I checked it:** All five runs completed; the final network diagram was generated; all 18 provided tests passed.
+
 ## Where the assistant was wrong
 
 - The first shell loop treated all five material names as one filename because of shell word-splitting behavior. It was corrected using a shell array.

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="Helvetica, Arial, sans-serif" data-layer-sizes="4,32,1" data-hidden-activation="tanh" role="img">
+<title>Fully connected network 4-32-1, tanh hidden activation, 193 parameters</title>
+<rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+<g class="edges">
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="117.1" stroke="#c53030" stroke-width="0.66" stroke-opacity="0.22"><title>w[0][0][0] = -0.0698</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="117.1" stroke="#2f855a" stroke-width="1.91" stroke-opacity="0.59"><title>w[0][0][1] = 0.4088</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="117.1" stroke="#c53030" stroke-width="0.54" stroke-opacity="0.19"><title>w[0][0][2] = -0.03801</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="117.1" stroke="#2f855a" stroke-width="0.73" stroke-opacity="0.24"><title>w[0][0][3] = 0.08905</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="143.2" stroke="#c53030" stroke-width="0.54" stroke-opacity="0.19"><title>w[0][1][0] = -0.03745</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="143.2" stroke="#c53030" stroke-width="2.08" stroke-opacity="0.64"><title>w[0][1][1] = -0.4561</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="143.2" stroke="#2f855a" stroke-width="1.40" stroke-opacity="0.44"><title>w[0][1][2] = 0.2706</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="143.2" stroke="#c53030" stroke-width="1.33" stroke-opacity="0.42"><title>w[0][1][3] = -0.2529</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="169.3" stroke="#c53030" stroke-width="0.46" stroke-opacity="0.17"><title>w[0][2][0] = -0.01599</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="169.3" stroke="#c53030" stroke-width="0.94" stroke-opacity="0.31"><title>w[0][2][1] = -0.1469</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="169.3" stroke="#c53030" stroke-width="0.93" stroke-opacity="0.30"><title>w[0][2][2] = -0.1427</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="169.3" stroke="#2f855a" stroke-width="0.50" stroke-opacity="0.18"><title>w[0][2][3] = 0.026</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="195.5" stroke="#2f855a" stroke-width="0.95" stroke-opacity="0.31"><title>w[0][3][0] = 0.1481</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="195.5" stroke="#c53030" stroke-width="0.62" stroke-opacity="0.21"><title>w[0][3][1] = -0.0593</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="195.5" stroke="#2f855a" stroke-width="2.39" stroke-opacity="0.72"><title>w[0][3][2] = 0.5384</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="195.5" stroke="#2f855a" stroke-width="0.41" stroke-opacity="0.15"><title>w[0][3][3] = 0.002098</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="221.6" stroke="#c53030" stroke-width="1.20" stroke-opacity="0.38"><title>w[0][4][0] = -0.2182</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="221.6" stroke="#2f855a" stroke-width="0.66" stroke-opacity="0.23"><title>w[0][4][1] = 0.07075</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="221.6" stroke="#c53030" stroke-width="1.13" stroke-opacity="0.36"><title>w[0][4][2] = -0.1969</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="221.6" stroke="#2f855a" stroke-width="0.66" stroke-opacity="0.22"><title>w[0][4][3] = 0.07001</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="247.7" stroke="#c53030" stroke-width="0.49" stroke-opacity="0.18"><title>w[0][5][0] = -0.02533</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="247.7" stroke="#2f855a" stroke-width="0.48" stroke-opacity="0.17"><title>w[0][5][1] = 0.02078</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="247.7" stroke="#2f855a" stroke-width="0.96" stroke-opacity="0.31"><title>w[0][5][2] = 0.152</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="247.7" stroke="#c53030" stroke-width="1.26" stroke-opacity="0.40"><title>w[0][5][3] = -0.2327</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="273.9" stroke="#c53030" stroke-width="0.74" stroke-opacity="0.25"><title>w[0][6][0] = -0.0916</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="273.9" stroke="#2f855a" stroke-width="1.49" stroke-opacity="0.47"><title>w[0][6][1] = 0.2968</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="273.9" stroke="#2f855a" stroke-width="0.48" stroke-opacity="0.17"><title>w[0][6][2] = 0.02246</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="273.9" stroke="#c53030" stroke-width="1.18" stroke-opacity="0.38"><title>w[0][6][3] = -0.2118</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="326.1" stroke="#2f855a" stroke-width="0.83" stroke-opacity="0.27"><title>w[0][25][0] = 0.1157</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="326.1" stroke="#2f855a" stroke-width="1.94" stroke-opacity="0.59"><title>w[0][25][1] = 0.4172</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="326.1" stroke="#c53030" stroke-width="0.83" stroke-opacity="0.27"><title>w[0][25][2] = -0.1169</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="326.1" stroke="#c53030" stroke-width="0.89" stroke-opacity="0.29"><title>w[0][25][3] = -0.1322</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="352.3" stroke="#c53030" stroke-width="1.08" stroke-opacity="0.35"><title>w[0][26][0] = -0.1855</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="352.3" stroke="#2f855a" stroke-width="0.72" stroke-opacity="0.24"><title>w[0][26][1] = 0.08798</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="352.3" stroke="#c53030" stroke-width="0.94" stroke-opacity="0.31"><title>w[0][26][2] = -0.1473</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="352.3" stroke="#c53030" stroke-width="1.76" stroke-opacity="0.54"><title>w[0][26][3] = -0.3675</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="378.4" stroke="#2f855a" stroke-width="0.71" stroke-opacity="0.24"><title>w[0][27][0] = 0.08378</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="378.4" stroke="#2f855a" stroke-width="1.75" stroke-opacity="0.54"><title>w[0][27][1] = 0.3672</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="378.4" stroke="#2f855a" stroke-width="0.80" stroke-opacity="0.27"><title>w[0][27][2] = 0.1086</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="378.4" stroke="#2f855a" stroke-width="1.07" stroke-opacity="0.34"><title>w[0][27][3] = 0.1806</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="404.5" stroke="#c53030" stroke-width="0.76" stroke-opacity="0.25"><title>w[0][28][0] = -0.09719</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="404.5" stroke="#c53030" stroke-width="1.52" stroke-opacity="0.47"><title>w[0][28][1] = -0.3038</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="404.5" stroke="#c53030" stroke-width="1.66" stroke-opacity="0.51"><title>w[0][28][2] = -0.3414</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="404.5" stroke="#2f855a" stroke-width="0.43" stroke-opacity="0.16"><title>w[0][28][3] = 0.007567</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="430.7" stroke="#c53030" stroke-width="0.97" stroke-opacity="0.31"><title>w[0][29][0] = -0.155</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="430.7" stroke="#2f855a" stroke-width="0.67" stroke-opacity="0.23"><title>w[0][29][1] = 0.07213</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="430.7" stroke="#2f855a" stroke-width="0.45" stroke-opacity="0.16"><title>w[0][29][2] = 0.01269</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="430.7" stroke="#2f855a" stroke-width="1.44" stroke-opacity="0.45"><title>w[0][29][3] = 0.283</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="456.8" stroke="#2f855a" stroke-width="0.43" stroke-opacity="0.16"><title>w[0][30][0] = 0.006896</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="456.8" stroke="#2f855a" stroke-width="1.08" stroke-opacity="0.35"><title>w[0][30][1] = 0.1846</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="456.8" stroke="#c53030" stroke-width="0.92" stroke-opacity="0.30"><title>w[0][30][2] = -0.1401</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="456.8" stroke="#c53030" stroke-width="1.08" stroke-opacity="0.34"><title>w[0][30][3] = -0.1831</title></line>
+<line class="edge" x1="130.0" y1="153.0" x2="480.0" y2="482.9" stroke="#2f855a" stroke-width="1.68" stroke-opacity="0.52"><title>w[0][31][0] = 0.3461</title></line>
+<line class="edge" x1="130.0" y1="251.0" x2="480.0" y2="482.9" stroke="#2f855a" stroke-width="0.70" stroke-opacity="0.24"><title>w[0][31][1] = 0.08205</title></line>
+<line class="edge" x1="130.0" y1="349.0" x2="480.0" y2="482.9" stroke="#2f855a" stroke-width="0.94" stroke-opacity="0.31"><title>w[0][31][2] = 0.1464</title></line>
+<line class="edge" x1="130.0" y1="447.0" x2="480.0" y2="482.9" stroke="#c53030" stroke-width="2.21" stroke-opacity="0.67"><title>w[0][31][3] = -0.4907</title></line>
+<line class="edge" x1="480.0" y1="117.1" x2="830.0" y2="300.0" stroke="#c53030" stroke-width="1.55" stroke-opacity="0.48"><title>w[1][0][0] = -0.3126</title></line>
+<line class="edge" x1="480.0" y1="143.2" x2="830.0" y2="300.0" stroke="#c53030" stroke-width="0.98" stroke-opacity="0.32"><title>w[1][0][1] = -0.1575</title></line>
+<line class="edge" x1="480.0" y1="169.3" x2="830.0" y2="300.0" stroke="#c53030" stroke-width="1.50" stroke-opacity="0.47"><title>w[1][0][2] = -0.2994</title></line>
+<line class="edge" x1="480.0" y1="195.5" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="0.75" stroke-opacity="0.25"><title>w[1][0][3] = 0.09567</title></line>
+<line class="edge" x1="480.0" y1="221.6" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="2.39" stroke-opacity="0.72"><title>w[1][0][4] = 0.5387</title></line>
+<line class="edge" x1="480.0" y1="247.7" x2="830.0" y2="300.0" stroke="#c53030" stroke-width="1.00" stroke-opacity="0.32"><title>w[1][0][5] = -0.1623</title></line>
+<line class="edge" x1="480.0" y1="273.9" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="0.50" stroke-opacity="0.18"><title>w[1][0][6] = 0.02653</title></line>
+<line class="edge" x1="480.0" y1="326.1" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="0.61" stroke-opacity="0.21"><title>w[1][0][25] = 0.05604</title></line>
+<line class="edge" x1="480.0" y1="352.3" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="0.45" stroke-opacity="0.16"><title>w[1][0][26] = 0.01271</title></line>
+<line class="edge" x1="480.0" y1="378.4" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="0.61" stroke-opacity="0.21"><title>w[1][0][27] = 0.05733</title></line>
+<line class="edge" x1="480.0" y1="404.5" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="1.12" stroke-opacity="0.36"><title>w[1][0][28] = 0.1952</title></line>
+<line class="edge" x1="480.0" y1="430.7" x2="830.0" y2="300.0" stroke="#c53030" stroke-width="0.87" stroke-opacity="0.29"><title>w[1][0][29] = -0.1273</title></line>
+<line class="edge" x1="480.0" y1="456.8" x2="830.0" y2="300.0" stroke="#c53030" stroke-width="1.16" stroke-opacity="0.37"><title>w[1][0][30] = -0.2061</title></line>
+<line class="edge" x1="480.0" y1="482.9" x2="830.0" y2="300.0" stroke="#2f855a" stroke-width="0.71" stroke-opacity="0.24"><title>w[1][0][31] = 0.08286</title></line>
+</g>
+<g class="neurons">
+<circle class="neuron" cx="130.0" cy="153.0" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>input 0</title></circle>
+<circle class="neuron" cx="130.0" cy="251.0" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>input 1</title></circle>
+<circle class="neuron" cx="130.0" cy="349.0" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>input 2</title></circle>
+<circle class="neuron" cx="130.0" cy="447.0" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>input 3</title></circle>
+<circle class="neuron" cx="480.0" cy="117.1" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 0, bias weight w00 = -0.1191</title></circle>
+<circle class="neuron" cx="480.0" cy="143.2" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 1, bias weight w10 = 0.216</title></circle>
+<circle class="neuron" cx="480.0" cy="169.3" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 2, bias weight w20 = -0.09429</title></circle>
+<circle class="neuron" cx="480.0" cy="195.5" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 3, bias weight w30 = 0.08952</title></circle>
+<circle class="neuron" cx="480.0" cy="221.6" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 4, bias weight w40 = -0.5224</title></circle>
+<circle class="neuron" cx="480.0" cy="247.7" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 5, bias weight w50 = 0.06708</title></circle>
+<circle class="neuron" cx="480.0" cy="273.9" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 6, bias weight w60 = 0.02411</title></circle>
+<circle class="neuron" cx="480.0" cy="326.1" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 25, bias weight w250 = -0.4256</title></circle>
+<circle class="neuron" cx="480.0" cy="352.3" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 26, bias weight w260 = -0.1403</title></circle>
+<circle class="neuron" cx="480.0" cy="378.4" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 27, bias weight w270 = 0.2819</title></circle>
+<circle class="neuron" cx="480.0" cy="404.5" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 28, bias weight w280 = -0.2412</title></circle>
+<circle class="neuron" cx="480.0" cy="430.7" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 29, bias weight w290 = -0.2565</title></circle>
+<circle class="neuron" cx="480.0" cy="456.8" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 30, bias weight w300 = -0.3122</title></circle>
+<circle class="neuron" cx="480.0" cy="482.9" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 1, neuron 31, bias weight w310 = 0.08871</title></circle>
+<circle class="neuron" cx="830.0" cy="300.0" r="7" fill="#ffffff" stroke="#2d3748" stroke-width="1.5"><title>layer 2, neuron 0, bias weight w00 = 0.2346</title></circle>
+<g class="ellipsis"><title>18 more neurons not drawn</title><circle cx="480.0" cy="294.0" r="2" fill="#4a5568"/><circle cx="480.0" cy="300.0" r="2" fill="#4a5568"/><circle cx="480.0" cy="306.0" r="2" fill="#4a5568"/></g>
+</g>
+<g class="labels" font-size="22" fill="#2d3748">
+<text x="130.0" y="44" text-anchor="middle" font-weight="bold">Input (4)<tspan x="130.0" dy="26" font-weight="normal" font-style="italic"></tspan></text>
+<text x="480.0" y="44" text-anchor="middle" font-weight="bold">Hidden 1 (32)<tspan x="480.0" dy="26" font-weight="normal" font-style="italic">tanh</tspan></text>
+<text x="830.0" y="44" text-anchor="middle" font-weight="bold">Output (1)<tspan x="830.0" dy="26" font-weight="normal" font-style="italic">linear</tspan></text>
+<text x="845.0" y="307.7" text-anchor="start">r</text>
+</g>
+<g class="legend" font-size="18" fill="#2d3748"><line x1="40" y1="538" x2="76" y2="538" stroke="#2f855a" stroke-width="4"/><text x="84" y="544.3">positive weight</text><line x1="250" y1="538" x2="286" y2="538" stroke="#c53030" stroke-width="4"/><text x="294" y="544.3">negative weight</text><text x="920" y="544.3" text-anchor="end" font-weight="bold">193 parameters</text><text x="40" y="576.3">line width and darkness: |weight| (largest 0.705)</text></g>
+</svg>
