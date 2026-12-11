@@ -50,8 +50,11 @@ white-marble test log-MSE 0.028375.
 
 ## Extension track(s)
 
-What you changed, what you measured, the result.
+Extension track choice and results will be added after selecting one of the course-approved tracks.
 
 ## What the error numbers hide
 
-One thing, shown with specific rows of your data.
+The raw white-marble MSE is 165.355044 while the log-transformed MSE is only 0.028375. This gap
+shows that a small number of bright specular rows dominate raw squared error. The worst
+theta-pair group is (1.472622, 1.472622), with pair MSE 26369.586948; its rows are listed in
+`results/white-marble_pair_errors.csv`.

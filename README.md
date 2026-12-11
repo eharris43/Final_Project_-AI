@@ -218,7 +218,16 @@ The starter's `.gitignore` already keeps out the MERL `.binary` files, your gene
 commit your code, your tests, `results/` (CSV files, `weights.txt`, `network.svg`, plots),
 `REPORT.md` and `AI_USAGE.md`.
 
-### 3.5 How do you see your log the way the grader does?
+### 3.5 Weights-file format
+
+The files written by `Network.save()` are UTF-8 JSON text. They store `layer_sizes`,
+`hidden_activation`, `input_encoding`, `output_transform`, optional `input_mean` and `input_std`
+arrays, and `weights`. Each weight matrix has shape
+`(layer_sizes[l+1], layer_sizes[l]+1)`; column zero is the bias weight and the remaining columns
+are connections from the preceding layer. `Network.load()` reconstructs the same arrays and
+metadata.
+
+### 3.6 How do you see your log the way the grader does?
 
 ```bash
 git log --date=short --pretty=format:"%h  %ad  %an  %s"

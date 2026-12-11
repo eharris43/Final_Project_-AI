@@ -122,6 +122,13 @@ class Network:
 
     def train_batch(self, X, y, learning_rate=1e-3):
         """Take one mean-squared-error SGD step and return the batch loss."""
+        loss, gradients = self.loss_and_gradients(X, y)
+        for layer in range(len(self.weights)):
+            self.weights[layer] -= learning_rate * gradients[layer]
+        return loss
+
+    def loss_and_gradients(self, X, y):
+        """Return mean-squared error and its analytical gradient for a batch."""
         target = np.asarray(y, dtype=float).reshape(-1, self.layer_sizes[-1])
         if len(target) != len(X):
             raise ValueError("X and y must have the same number of rows")
@@ -135,9 +142,7 @@ class Network:
             gradients[layer] = delta.T @ previous
             if layer:
                 delta = (delta @ self.weights[layer][:, 1:]) * self._activation_derivative(preactivations[layer - 1])
-        for layer in range(len(self.weights)):
-            self.weights[layer] -= learning_rate * gradients[layer]
-        return loss
+        return loss, gradients
 
     def fit(self, X, y, epochs=150, learning_rate=1e-3, batch_size=256,
             validation_data=None, seed=411, patience=None):
