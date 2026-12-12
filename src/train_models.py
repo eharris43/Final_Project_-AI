@@ -80,7 +80,7 @@ def main():
         plt.close(fig)
         print(f"  epochs={len(history['train_loss'])} train={history['train_loss'][-1]:.6f} test={history['validation_loss'][-1]:.6f}", flush=True)
 
-    with (results / "materials.csv").open("w", newline="", encoding="utf-8") as f:
+    with (results / "training_summary.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(("material", "epochs", "train_log_mse", "test_log_mse"))
         writer.writerows(summary_rows)
